@@ -1,0 +1,2 @@
+Se debe diseñar e implementar un IDE para el pseudo lenguaje C!, este debe de con una interfaz que sea capaz de modificar el código que escriba. Este IDE debe disponer con una visualización de la RAM, donde se guardan las variables y muestran datos como dirección de la memoria, valor, etiqueta y conteo de referencias. 
+Se debe de implementar un servidor que se encarga de esta administración de la RAM y de la lógica del pseudo lenguaje.
