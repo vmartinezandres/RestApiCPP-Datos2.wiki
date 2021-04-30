@@ -1,1 +1,1 @@
-Diagrama de clases:
+![](file:///D:/Users/Admin/Downloads/Diagrama%20server.png)
